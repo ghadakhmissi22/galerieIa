@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Galerie produits — 3 cartes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+   <header class="shop-header">
+  <div class="shop-left">
+    <div class="logo">🛍️</div>
+    <h1 class="shop-title">My Boutique</h1>
+  </div>
+
+  <div class="shop-center">
+    <input type="text" class="search-bar" placeholder="Rechercher un produit..." />
+  </div>
+
+  <div class="shop-right">
+    <button class="theme-toggle" id="themeToggle" aria-pressed="false" title="Basculer le thème">
+      <span id="themeIcon">🌞</span>
+      <span id="themeLabel">Clair</span>
+    </button>
+  </div>
+</header>
+
+    <main>
+      <section class="grid" id="productGrid">
+
+        <!-- Card 1 -->
+        <article class="card" tabindex="0">
+          <div class="card-image">
+            <span class="badge">Nouveau</span>
+            <img src="https://www.1fodiscount.com/ressources/site/img/product/casque-gamer-sans-fil-logitech-g735-aurora-rgb-blanc_250592__480.webp">
+          </div>
+          <div class="card-content">
+            <h3 class="title">Casque sans fil Aurora</h3>
+            <p class="desc">Son immersif, réduction de bruit active et 30h d'autonomie.</p>
+            <div class="tags" aria-hidden="true">
+              <span class="tag">Audio</span>
+              <span class="tag">Bluetooth 5.2</span>
+            </div>
+            <div class="meta">
+              <div class="price">129€</div>
+              <button class="btn">Ajouter</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="card" tabindex="0">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Produit 2">
+          </div>
+          <div class="card-content">
+            <h3 class="title">Montre Connectée Vela</h3>
+            <p class="desc">Suivi santé, GPS intégré et autonomie pour plusieurs jours.</p>
+            <div class="tags" aria-hidden="true">
+              <span class="tag">Wearable</span>
+              <span class="tag">Étanche</span>
+            </div>
+            <div class="meta">
+              <div class="price">199€</div>
+              <button class="btn">Ajouter</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="card" tabindex="0">
+          <div class="card-image">
+            <img src="https://cdn.affilizz.com/__s__/images/products/v2/fr_FR/654565b5/f3f8aa/0f44/44c1c4_main.jpg?p=wc_picture" alt="Produit 3">
+          </div>
+          <div class="card-content">
+            <h3 class="title">Sac à dos Explorer</h3>
+            <p class="desc">Robuste, compartiment pour ordinateur et design ergonomique.</p>
+            <div class="tags" aria-hidden="true">
+              <span class="tag">Voyage</span>
+              <span class="tag">15L</span>
+            </div>
+            <div class="meta">
+              <div class="price">79€</div>
+              <button class="btn">Ajouter</button>
+            </div>
+          </div>
+        </article>
+
+      </section>
+    </main>
+
+    <footer>
+      Petite galerie de démonstration — modifiez les images et textes comme vous le souhaitez.
+    </footer>
+  </div>
+<script src="script.js"></script>
+</body>
+</html>
